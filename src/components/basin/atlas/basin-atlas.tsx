@@ -22,6 +22,7 @@ import "leaflet/dist/leaflet.css";
 import { fetchJsonOrNull } from "@/lib/data/fetch-json";
 import { HighlightFlyer, LocateFlyer, MapController } from "./map-controllers";
 import { DataOnThisMap } from "./data-on-this-map";
+import { CollaborationCredit } from "./collaboration-credit";
 import { DepPanel } from "./panels/dep";
 import { FeaturePanel } from "./panels/feature";
 import { GapPanel } from "./panels/gap";
@@ -820,6 +821,7 @@ export function BasinAtlas({ cityDisplayName, manifest, inventory, initialRiverI
               </button>
             ) : null;
           })()}
+          {manifest.collaboration && <CollaborationCredit collaboration={manifest.collaboration} />}
           {/* Basin intro - desktop rail only, collapsed by default to save space. */}
           <details className="hidden md:block group mt-2">
             <summary className="cursor-pointer list-none flex items-center gap-1 text-[11px] font-medium text-slate-500 dark:text-slate-400 hover:text-slate-700 dark:hover:text-slate-200">
