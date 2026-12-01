@@ -258,8 +258,8 @@ export interface BasinManifest {
   defaultFitFamilies?: string[];
   /** Collaboration attribution (e.g. "Developed in collaboration with" +
    *  the partner's logo - the partner's NAME lives inside the logo image;
-   *  alt text carries it for screen readers). Rendered on the atlas
-   *  "Data on this map" block and the embed header. Absent = no partner
+   *  alt text carries it for screen readers). Rendered at the top of the
+   *  atlas rail, under the basin name, and in the embed header. Absent = no partner
    *  attribution on those surfaces. */
   collaboration?: {
     /** Lead-in line, e.g. "Developed in collaboration with". */
