@@ -15,22 +15,22 @@
       }
     ],
     "method": "api",
-    "produced_at": "2026-12-24",
+    "produced_at": "2026-12-27",
     "produced_by": "neer-vazhvu-api/scripts/scrape_apwrims_reservoirs.py",
     "note": "Read from the APWRIMS JSON API. Live storage is computed as published gross storage minus design dead storage, except where storage_note says APWRIMS published live storage; the design values are checked against APWRIMS's reservoir attributes on every run. Readings are dated by their own timestamps."
   },
   "_source": "APWRIMS daily reservoir feed (AP Water Resources Department)",
   "_source_url": "https://apwrims.ap.gov.in/api/reservoir/timeseries",
-  "_fetched": "2026-12-24",
+  "_fetched": "2026-12-27",
   "_note": "Live storage for the four reservoirs that feed GVMC, from the APWRIMS daily reservoir feed. Yeleru's storage includes Godavari water that the Purushottapatnam lift sends through the Polavaram Left Main Canal into the reservoir (since July 2018). VIWSCO's Kateru pump house sends Godavari water through a 56 km pipeline into the Yeleru canal (since December 2004), not into the reservoir, so that water is not in these figures. All four are multi-use: irrigation, industry and the city draw on the same storage. GVMC's own Mudasarlova reservoir and the Gambhiramgedda reservoir are not in this feed.",
   "storage_note": "storage_tmc, storage_mcum and storage_pct_live are LIVE storage: APWRIMS publishes gross storage in TMC, and live storage is gross minus the design dead storage (the water below the lowest outlet), floored at zero. storage_pct_live is live storage as a share of designed live capacity. gross_storage_tmc and gross_pct keep the published gross figures. Each reading is dated by the IST date of its own timestamp. Readings that fail a sanity check are counted under quality.rejected and left out. Up to 15 September 2026, APWRIMS published Meghadrigedda's storage as live storage, not gross: those figures reach the design live capacity at full reservoir level, and from the next day the same levels read higher by the dead storage. They are used as live storage, and gross_storage_tmc for those days is the published figure plus the dead storage.",
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-27",
   "quality": {
     "window": {
-      "start": "2025-12-17",
-      "end": "2026-12-24"
+      "start": "2025-12-20",
+      "end": "2026-12-27"
     },
-    "readings_accepted": 1424,
+    "readings_accepted": 1423,
     "rejected": {
       "level_storage_mismatch": 5
     },
@@ -58,8 +58,8 @@
       "gross_capacity_mcum": 33.1,
       "dead_storage_mcum": 3.68,
       "live_capacity_mcum": 29.42,
-      "date": "2026-12-24",
-      "reading_time": "2026-12-24T06:10+05:30",
+      "date": "2026-12-27",
+      "reading_time": "2026-12-27T07:39+05:30",
       "level_m": 18.197,
       "level_ft": 59.7,
       "gross_storage_tmc": 1.043,
@@ -70,38 +70,11 @@
       "inflow_cusecs": 0,
       "outflow_cusecs": 15,
       "storage_mcum": 25.85,
-      "last_year_date": "2025-12-24",
-      "last_year_storage_tmc": 0.86,
-      "last_year_storage_mcum": 24.35,
-      "last_year_pct_live": 82.77,
+      "last_year_date": "2025-12-27",
+      "last_year_storage_tmc": 0.85,
+      "last_year_storage_mcum": 24.07,
+      "last_year_pct_live": 81.81,
       "history": [
-        {
-          "date": "2026-11-25",
-          "level_m": 18.349,
-          "gross_storage_tmc": 1.089,
-          "storage_tmc": 0.959,
-          "storage_pct_live": 92.3,
-          "inflow_cusecs": 0,
-          "outflow_cusecs": 15
-        },
-        {
-          "date": "2026-11-26",
-          "level_m": 18.349,
-          "gross_storage_tmc": 1.089,
-          "storage_tmc": 0.959,
-          "storage_pct_live": 92.3,
-          "inflow_cusecs": 0,
-          "outflow_cusecs": 15
-        },
-        {
-          "date": "2026-11-27",
-          "level_m": 18.349,
-          "gross_storage_tmc": 1.089,
-          "storage_tmc": 0.959,
-          "storage_pct_live": 92.3,
-          "inflow_cusecs": 0,
-          "outflow_cusecs": 15
-        },
         {
           "date": "2026-11-28",
           "level_m": 18.349,
@@ -344,6 +317,33 @@
           "storage_pct_live": 87.87,
           "inflow_cusecs": 0,
           "outflow_cusecs": 15
+        },
+        {
+          "date": "2026-12-25",
+          "level_m": 18.197,
+          "gross_storage_tmc": 1.043,
+          "storage_tmc": 0.913,
+          "storage_pct_live": 87.87,
+          "inflow_cusecs": 0,
+          "outflow_cusecs": 15
+        },
+        {
+          "date": "2026-12-26",
+          "level_m": 18.197,
+          "gross_storage_tmc": 1.043,
+          "storage_tmc": 0.913,
+          "storage_pct_live": 87.87,
+          "inflow_cusecs": 0,
+          "outflow_cusecs": 15
+        },
+        {
+          "date": "2026-12-27",
+          "level_m": 18.197,
+          "gross_storage_tmc": 1.043,
+          "storage_tmc": 0.913,
+          "storage_pct_live": 87.87,
+          "inflow_cusecs": 0,
+          "outflow_cusecs": 15
         }
       ],
       "days_reported_last_30": 30
@@ -365,50 +365,23 @@
       "gross_capacity_mcum": 101.94,
       "dead_storage_mcum": 9.34,
       "live_capacity_mcum": 92.6,
-      "date": "2026-12-24",
-      "reading_time": "2026-12-24T06:52+05:30",
-      "level_m": 113.22,
-      "level_ft": 371.46,
-      "gross_storage_tmc": 3.268,
-      "gross_pct": 90.78,
-      "storage_tmc": 2.938,
-      "storage_pct_live": 89.85,
+      "date": "2026-12-27",
+      "reading_time": "2026-12-27T06:36+05:30",
+      "level_m": 113.19,
+      "level_ft": 371.36,
+      "gross_storage_tmc": 3.256,
+      "gross_pct": 90.44,
+      "storage_tmc": 2.926,
+      "storage_pct_live": 89.48,
       "below_dead_storage": false,
-      "inflow_cusecs": 65,
+      "inflow_cusecs": 77,
       "outflow_cusecs": 123,
-      "storage_mcum": 83.19,
-      "last_year_date": "2025-12-24",
-      "last_year_storage_tmc": 2.72,
-      "last_year_storage_mcum": 77.02,
-      "last_year_pct_live": 83.18,
+      "storage_mcum": 82.85,
+      "last_year_date": "2025-12-27",
+      "last_year_storage_tmc": 2.7,
+      "last_year_storage_mcum": 76.46,
+      "last_year_pct_live": 82.57,
       "history": [
-        {
-          "date": "2026-11-25",
-          "level_m": 113.15,
-          "gross_storage_tmc": 3.239,
-          "storage_tmc": 2.909,
-          "storage_pct_live": 88.96,
-          "inflow_cusecs": 356,
-          "outflow_cusecs": 113
-        },
-        {
-          "date": "2026-11-26",
-          "level_m": 113.18,
-          "gross_storage_tmc": 3.252,
-          "storage_tmc": 2.922,
-          "storage_pct_live": 89.36,
-          "inflow_cusecs": 263,
-          "outflow_cusecs": 113
-        },
-        {
-          "date": "2026-11-27",
-          "level_m": 113.2,
-          "gross_storage_tmc": 3.26,
-          "storage_tmc": 2.93,
-          "storage_pct_live": 89.6,
-          "inflow_cusecs": 206,
-          "outflow_cusecs": 113
-        },
         {
           "date": "2026-11-28",
           "level_m": 113.22,
@@ -651,6 +624,33 @@
           "storage_pct_live": 89.85,
           "inflow_cusecs": 65,
           "outflow_cusecs": 123
+        },
+        {
+          "date": "2026-12-25",
+          "level_m": 113.21,
+          "gross_storage_tmc": 3.265,
+          "storage_tmc": 2.935,
+          "storage_pct_live": 89.76,
+          "inflow_cusecs": 88,
+          "outflow_cusecs": 123
+        },
+        {
+          "date": "2026-12-26",
+          "level_m": 113.2,
+          "gross_storage_tmc": 3.26,
+          "storage_tmc": 2.93,
+          "storage_pct_live": 89.6,
+          "inflow_cusecs": 65,
+          "outflow_cusecs": 123
+        },
+        {
+          "date": "2026-12-27",
+          "level_m": 113.19,
+          "gross_storage_tmc": 3.256,
+          "storage_tmc": 2.926,
+          "storage_pct_live": 89.48,
+          "inflow_cusecs": 77,
+          "outflow_cusecs": 123
         }
       ],
       "days_reported_last_30": 30
@@ -672,50 +672,23 @@
       "gross_capacity_mcum": 94.15,
       "dead_storage_mcum": 4.25,
       "live_capacity_mcum": 89.91,
-      "date": "2026-12-24",
-      "reading_time": "2026-12-24T07:35+05:30",
-      "level_m": 90.373,
-      "level_ft": 296.5,
-      "gross_storage_tmc": 3.2625,
-      "gross_pct": 98.12,
-      "storage_tmc": 3.113,
-      "storage_pct_live": 98.03,
+      "date": "2026-12-27",
+      "reading_time": "2026-12-27T07:19+05:30",
+      "level_m": 90.343,
+      "level_ft": 296.4,
+      "gross_storage_tmc": 3.25,
+      "gross_pct": 97.74,
+      "storage_tmc": 3.1,
+      "storage_pct_live": 97.64,
       "below_dead_storage": false,
-      "inflow_cusecs": 25,
+      "inflow_cusecs": 0,
       "outflow_cusecs": 25,
-      "storage_mcum": 88.15,
-      "last_year_date": "2025-12-24",
+      "storage_mcum": 87.78,
+      "last_year_date": "2025-12-27",
       "last_year_storage_tmc": 3.09,
       "last_year_storage_mcum": 87.5,
       "last_year_pct_live": 97.32,
       "history": [
-        {
-          "date": "2026-11-25",
-          "level_m": 90.221,
-          "gross_storage_tmc": 3.2,
-          "storage_tmc": 3.05,
-          "storage_pct_live": 96.06,
-          "inflow_cusecs": 40,
-          "outflow_cusecs": 40
-        },
-        {
-          "date": "2026-11-26",
-          "level_m": 90.251,
-          "gross_storage_tmc": 3.2125,
-          "storage_tmc": 3.062,
-          "storage_pct_live": 96.46,
-          "inflow_cusecs": 185,
-          "outflow_cusecs": 40
-        },
-        {
-          "date": "2026-11-27",
-          "level_m": 90.251,
-          "gross_storage_tmc": 3.2125,
-          "storage_tmc": 3.062,
-          "storage_pct_live": 96.46,
-          "inflow_cusecs": 25,
-          "outflow_cusecs": 25
-        },
         {
           "date": "2026-11-28",
           "level_m": 90.282,
@@ -958,9 +931,27 @@
           "storage_pct_live": 98.03,
           "inflow_cusecs": 25,
           "outflow_cusecs": 25
+        },
+        {
+          "date": "2026-12-25",
+          "level_m": 90.373,
+          "gross_storage_tmc": 3.2625,
+          "storage_tmc": 3.113,
+          "storage_pct_live": 98.03,
+          "inflow_cusecs": 25,
+          "outflow_cusecs": 25
+        },
+        {
+          "date": "2026-12-27",
+          "level_m": 90.343,
+          "gross_storage_tmc": 3.25,
+          "storage_tmc": 3.1,
+          "storage_pct_live": 97.64,
+          "inflow_cusecs": 0,
+          "outflow_cusecs": 25
         }
       ],
-      "days_reported_last_30": 30
+      "days_reported_last_30": 29
     },
     {
       "source_code": "yeleru",
@@ -979,50 +970,23 @@
       "gross_capacity_mcum": 682.72,
       "dead_storage_mcum": 174.43,
       "live_capacity_mcum": 508.29,
-      "date": "2026-12-24",
-      "reading_time": "2026-12-24T06:00+05:30",
-      "level_m": 85.289,
-      "level_ft": 279.82,
-      "gross_storage_tmc": 21.54,
-      "gross_pct": 89.34,
-      "storage_tmc": 15.38,
-      "storage_pct_live": 85.68,
+      "date": "2026-12-27",
+      "reading_time": "2026-12-27T06:00+05:30",
+      "level_m": 85.14,
+      "level_ft": 279.33,
+      "gross_storage_tmc": 21.26,
+      "gross_pct": 88.18,
+      "storage_tmc": 15.1,
+      "storage_pct_live": 84.12,
       "below_dead_storage": false,
       "inflow_cusecs": 98,
       "outflow_cusecs": 1200,
-      "storage_mcum": 435.51,
-      "last_year_date": "2025-12-24",
-      "last_year_storage_tmc": 15.5,
-      "last_year_storage_mcum": 438.91,
-      "last_year_pct_live": 86.35,
+      "storage_mcum": 427.58,
+      "last_year_date": "2025-12-27",
+      "last_year_storage_tmc": 15.31,
+      "last_year_storage_mcum": 433.53,
+      "last_year_pct_live": 85.29,
       "history": [
-        {
-          "date": "2026-11-25",
-          "level_m": 85.71,
-          "gross_storage_tmc": 22.38,
-          "storage_tmc": 16.22,
-          "storage_pct_live": 90.36,
-          "inflow_cusecs": 500,
-          "outflow_cusecs": 500
-        },
-        {
-          "date": "2026-11-26",
-          "level_m": 85.71,
-          "gross_storage_tmc": 22.38,
-          "storage_tmc": 16.22,
-          "storage_pct_live": 90.36,
-          "inflow_cusecs": 500,
-          "outflow_cusecs": 500
-        },
-        {
-          "date": "2026-11-27",
-          "level_m": 85.71,
-          "gross_storage_tmc": 22.38,
-          "storage_tmc": 16.22,
-          "storage_pct_live": 90.36,
-          "inflow_cusecs": 500,
-          "outflow_cusecs": 500
-        },
         {
           "date": "2026-11-28",
           "level_m": 85.719,
@@ -1263,6 +1227,33 @@
           "gross_storage_tmc": 21.54,
           "storage_tmc": 15.38,
           "storage_pct_live": 85.68,
+          "inflow_cusecs": 98,
+          "outflow_cusecs": 1200
+        },
+        {
+          "date": "2026-12-25",
+          "level_m": 85.237,
+          "gross_storage_tmc": 21.45,
+          "storage_tmc": 15.29,
+          "storage_pct_live": 85.18,
+          "inflow_cusecs": 98,
+          "outflow_cusecs": 1200
+        },
+        {
+          "date": "2026-12-26",
+          "level_m": 85.189,
+          "gross_storage_tmc": 21.35,
+          "storage_tmc": 15.19,
+          "storage_pct_live": 84.62,
+          "inflow_cusecs": 98,
+          "outflow_cusecs": 1200
+        },
+        {
+          "date": "2026-12-27",
+          "level_m": 85.14,
+          "gross_storage_tmc": 21.26,
+          "storage_tmc": 15.1,
+          "storage_pct_live": 84.12,
           "inflow_cusecs": 98,
           "outflow_cusecs": 1200
         }
